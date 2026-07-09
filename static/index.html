@@ -294,6 +294,15 @@ const LocalDB = {
 
 async function getPlanBundle() {
   if (planCache) return planCache;
+  // En Vercel (estático) no hay Flask: usar plan.json directo.
+  // En local Flask, /api/plan también funciona. Ambos soportados.
+  try {
+    const r = await fetch('/plan.json', {cache: 'no-cache'});
+    if (r.ok) {
+      planCache = await r.json();
+      return planCache;
+    }
+  } catch(e) {}
   try {
     const r = await fetch('/api/plan');
     if (r.ok) {
@@ -301,9 +310,7 @@ async function getPlanBundle() {
       return planCache;
     }
   } catch(e) {}
-  const r = await fetch('/plan.json');
-  planCache = await r.json();
-  return planCache;
+  throw new Error('No se pudo cargar el plan');
 }
 
 async function localProgress() {
