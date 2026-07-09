@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H.E.R.O. Gold — Fitness Challenge</title>
+<meta name="theme-color" content="#05070d">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="HERO Gold">
+<link rel="manifest" href="/manifest.webmanifest">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#05070d; --bg2:#0b1020; --card:rgba(18,24,42,.72); --card2:rgba(255,255,255,.075);
+  --surface:rgba(255,255,255,.06); --surface2:rgba(255,255,255,.1);
+  --accent:#d6ff3f; --accent2:#00f5a0; --gold:#ffcf3f; --orange:#ff7a18;
+  --ok:#29f28f; --warn:#ffcf3f; --bad:#ff4560;
+  --txt:#f6f8ff; --txt2:#9ba7c6; --muted:#66708f; --border:rgba(255,255,255,.12);
+  --glow:0 0 30px rgba(214,255,63,.22); --shadow:0 22px 80px rgba(0,0,0,.42);
+  --radius:22px; --radius-sm:14px; --mono:'JetBrains Mono',ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background:
+    radial-gradient(circle at 12% 5%,rgba(214,255,63,.18),transparent 26%),
+    radial-gradient(circle at 88% 2%,rgba(0,245,160,.13),transparent 30%),
+    radial-gradient(circle at 60% 90%,rgba(255,122,24,.08),transparent 35%),
+    linear-gradient(180deg,#05070d 0%,#0b1020 48%,#05070d 100%);
+  color:var(--txt);min-height:100vh;overflow-x:hidden;
+}
+body:before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:44px 44px;mask-image:linear-gradient(to bottom,rgba(0,0,0,.75),transparent 85%);
+}
+body:after{
+  content:"H.E.R.O";position:fixed;right:-70px;top:150px;z-index:-1;
+  font-size:15vw;font-weight:900;letter-spacing:-.09em;color:rgba(255,255,255,.025);transform:rotate(-90deg);
+}
+header{
+  position:relative;padding:34px 28px 92px;border-bottom:1px solid var(--border);overflow:hidden;
+  background:linear-gradient(135deg,rgba(6,9,18,.96),rgba(19,28,50,.88)),radial-gradient(circle at 35% 0%,rgba(214,255,63,.26),transparent 35%);
+}
+header:before{content:"";position:absolute;inset:-100px -80px auto auto;width:420px;height:420px;background:radial-gradient(circle,rgba(214,255,63,.26),transparent 65%);filter:blur(8px)}
+header:after{content:"";position:absolute;left:28px;right:28px;bottom:26px;height:1px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.6}
+header h1{
+  position:relative;font-size:clamp(2.2rem,6vw,5.8rem);line-height:.9;font-weight:900;letter-spacing:-.08em;
+  background:linear-gradient(135deg,#fff 0%,var(--accent) 38%,var(--accent2) 78%,#fff 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 42px rgba(214,255,63,.25);
+}
+header .sub{position:relative;color:var(--txt2);font-size:clamp(.85rem,1.8vw,1.05rem);margin-top:12px;max-width:760px;font-weight:500}
+nav{
+  position:sticky;top:0;z-index:60;display:flex;gap:8px;margin:-54px auto 0;padding:10px;
+  max-width:min(980px,calc(100% - 32px));flex-wrap:wrap;border:1px solid var(--border);
+  background:rgba(8,12,23,.72);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);
+  border-radius:999px;box-shadow:0 20px 60px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.08);
+}
+nav button{background:transparent;border:0;color:var(--txt2);padding:12px 18px;cursor:pointer;border-radius:999px;font-size:.88rem;font-weight:700;transition:.22s;letter-spacing:-.02em}
+nav button.active{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06100b;box-shadow:var(--glow)}
+nav button:hover{color:var(--txt);background:rgba(255,255,255,.08);transform:translateY(-1px)}
+main{padding:34px 24px 150px;max-width:1220px;margin:0 auto}
+.block{
+  position:relative;background:linear-gradient(180deg,rgba(255,255,255,.085),rgba(255,255,255,.045));
+  border:1px solid var(--border);border-radius:var(--radius);padding:22px;margin-bottom:18px;
+  box-shadow:var(--shadow),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(18px);overflow:hidden;
+}
+.block:before{content:"";position:absolute;inset:0 0 auto 0;height:1px;background:linear-gradient(90deg,transparent,rgba(214,255,63,.55),transparent)}
+.block h2{color:var(--txt);font-size:clamp(1.1rem,2.4vw,1.65rem);letter-spacing:-.045em;font-weight:850;margin-bottom:8px}
+.block h2:before{content:"// ";font-family:var(--mono);font-size:.68em;color:var(--accent);font-weight:700;letter-spacing:0}
+.block .goal{color:var(--txt2);font-size:.92rem;line-height:1.55;margin-bottom:14px}
+.weeks-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:14px}
+.week-card{
+  position:relative;background:linear-gradient(160deg,rgba(255,255,255,.095),rgba(255,255,255,.035));border:1px solid var(--border);
+  border-radius:18px;padding:16px;cursor:pointer;transition:.25s;min-height:132px;overflow:hidden;
+}
+.week-card:after{content:"";position:absolute;right:-42px;bottom:-42px;width:105px;height:105px;border-radius:50%;background:radial-gradient(circle,rgba(214,255,63,.22),transparent 70%)}
+.week-card:hover{border-color:rgba(214,255,63,.55);transform:translateY(-5px) scale(1.012);box-shadow:0 18px 55px rgba(0,0,0,.35),var(--glow)}
+.week-card .wnum{color:var(--accent);font-size:2.15rem;line-height:1;font-weight:900;font-family:var(--mono)}
+.week-card .wnum:before{content:"W";font-size:.46em;color:var(--muted);margin-right:2px}
+.week-card .label{font-size:.82rem;color:var(--txt);margin-top:10px;font-weight:650;line-height:1.3}
+.week-card .block-tag{display:inline-flex;margin-top:10px;font-size:.68rem;color:#06100b;background:linear-gradient(135deg,var(--accent),var(--accent2));padding:5px 8px;border-radius:999px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.days-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:12px}
+.day-card{
+  background:linear-gradient(135deg,rgba(255,255,255,.09),rgba(255,255,255,.035));border:1px solid var(--border);
+  border-left:0;border-radius:18px;padding:16px;cursor:pointer;transition:.23s;position:relative;overflow:hidden;
+}
+.day-card:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:linear-gradient(var(--accent),var(--accent2))}
+.day-card:hover{transform:translateY(-3px);border-color:rgba(214,255,63,.45);box-shadow:0 14px 42px rgba(0,0,0,.28)}
+.day-card .dn{font-weight:850;color:var(--txt);font-size:1rem;letter-spacing:-.03em}
+.day-card .focus{font-size:.82rem;color:var(--txt2);margin-top:6px;line-height:1.35}
+.day-card .meta{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted);margin-top:14px;font-family:var(--mono)}
+.ex-item{
+  background:linear-gradient(140deg,rgba(255,255,255,.08),rgba(255,255,255,.035));border:1px solid var(--border);
+  border-radius:18px;padding:14px;margin-bottom:10px;transition:.22s;position:relative;overflow:hidden;
+}
+.ex-item:hover{border-color:rgba(255,255,255,.22);transform:translateY(-1px)}
+.ex-item.done{background:linear-gradient(140deg,rgba(41,242,143,.22),rgba(41,242,143,.06));border-color:rgba(41,242,143,.55);box-shadow:0 0 26px rgba(41,242,143,.09)}
+.ex-item.test{border-left:4px solid var(--orange)}
+.ex-item.test:before{content:"TEST";position:absolute;right:12px;top:10px;font-family:var(--mono);font-size:.62rem;color:#06100b;background:linear-gradient(135deg,var(--gold),var(--orange));padding:4px 7px;border-radius:999px;font-weight:900}
+.ex-item.rest{border-left:4px solid var(--muted);opacity:.82}
+.ex-row{display:flex;align-items:flex-start;gap:12px}
+.ex-row input[type=checkbox]{appearance:none;margin-top:3px;width:23px;height:23px;min-width:23px;border:1px solid rgba(255,255,255,.25);border-radius:8px;background:rgba(0,0,0,.22);cursor:pointer;display:grid;place-content:center;transition:.2s}
+.ex-row input[type=checkbox]:checked{background:linear-gradient(135deg,var(--accent),var(--accent2));border-color:transparent;box-shadow:0 0 18px rgba(214,255,63,.28)}
+.ex-row input[type=checkbox]:checked:after{content:"✓";color:#06100b;font-weight:950;font-size:16px}
+.ex-info{flex:1;min-width:0}.ex-name{font-weight:800;color:var(--txt);letter-spacing:-.03em}.ex-target{color:var(--accent);font-size:.82rem;margin-left:8px;font-family:var(--mono);font-weight:700}
+.ex-notes{color:var(--txt2);font-size:.78rem;margin-top:7px;line-height:1.45}.ex-sets{font-size:.72rem;color:var(--muted);margin-top:7px;font-family:var(--mono)}
+.actual-input{display:flex;gap:8px;align-items:center;margin-top:12px;flex-wrap:wrap}.actual-input input{background:rgba(0,0,0,.25);border:1px solid var(--border);color:var(--txt);border-radius:12px;padding:8px 10px;width:110px;font-size:.86rem;outline:none}.actual-input input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(214,255,63,.12)}.actual-input label{font-size:.75rem;color:var(--txt2);font-weight:700}
+.timer-box{position:fixed;bottom:24px;right:24px;background:rgba(8,12,23,.78);border:1px solid rgba(214,255,63,.38);border-radius:24px;padding:16px;width:292px;box-shadow:0 30px 80px rgba(0,0,0,.55),var(--glow),inset 0 1px 0 rgba(255,255,255,.08);z-index:100;backdrop-filter:blur(24px)}
+.timer-display{font-size:3rem;font-weight:900;color:var(--accent);text-align:center;font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.08em;text-shadow:0 0 28px rgba(214,255,63,.28)}
+.timer-label{text-align:center;color:var(--txt2);font-size:.72rem;margin-bottom:4px;text-transform:uppercase;letter-spacing:.16em;font-weight:800}.timer-btns{display:flex;gap:7px;margin-top:10px;flex-wrap:wrap}.timer-btns button{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06100b;border:none;padding:9px 11px;border-radius:13px;cursor:pointer;font-weight:900;font-size:.76rem;flex:1;min-width:62px;box-shadow:0 8px 24px rgba(214,255,63,.14);transition:.2s}.timer-btns button:hover{transform:translateY(-2px)}.timer-btns button.stop{background:linear-gradient(135deg,#ff4560,#ff7a18);color:#fff}.timer-btns button.alt{background:rgba(255,255,255,.075);color:var(--txt);border:1px solid var(--border);box-shadow:none}
+.progress-bar{height:10px;background:rgba(255,255,255,.08);border-radius:999px;overflow:hidden;margin-top:10px}.progress-bar div{height:100%;background:linear-gradient(90deg,var(--accent),var(--accent2));box-shadow:0 0 20px rgba(214,255,63,.35);transition:width .4s}
+.stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:14px;margin-bottom:10px}.stat{background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.035));border:1px solid var(--border);border-radius:20px;padding:18px;text-align:left;position:relative;overflow:hidden}.stat:after{content:"";position:absolute;right:-30px;top:-30px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(214,255,63,.16),transparent 70%)}.stat .val{font-size:2.2rem;font-weight:900;color:var(--accent);letter-spacing:-.08em;font-family:var(--mono)}.stat .lbl{font-size:.75rem;color:var(--txt2);margin-top:7px;text-transform:uppercase;letter-spacing:.08em;font-weight:800}
+.station-row{background:linear-gradient(140deg,rgba(255,255,255,.08),rgba(255,255,255,.035));border:1px solid var(--border);border-radius:18px;padding:15px;margin-bottom:10px;display:grid;grid-template-columns:1fr 110px 150px;gap:12px;align-items:center}.station-row .st-name{color:var(--txt);font-weight:850}.station-row .st-best{color:var(--accent);font-weight:900;text-align:center;font-family:var(--mono)}.station-row .st-goal{color:var(--txt2);font-size:.75rem;text-align:center}.station-row .goal-line{grid-column:1/-1;color:var(--muted);font-size:.75rem;line-height:1.4}
+.test-modal{position:fixed;inset:0;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;z-index:200;backdrop-filter:blur(14px)}.test-modal.show{display:flex}.test-modal form{background:linear-gradient(160deg,rgba(20,28,50,.96),rgba(7,10,20,.96));padding:24px;border-radius:24px;width:90%;max-width:430px;border:1px solid rgba(214,255,63,.32);box-shadow:0 30px 90px rgba(0,0,0,.65),var(--glow)}.test-modal label{display:block;color:var(--txt2);font-size:.78rem;margin-top:12px;margin-bottom:6px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.test-modal input,.test-modal textarea,.test-modal select{width:100%;background:rgba(0,0,0,.25)!important;border:1px solid var(--border)!important;color:var(--txt)!important;border-radius:13px!important;padding:10px!important;outline:none}.test-modal input:focus,.test-modal textarea:focus,.test-modal select:focus{border-color:var(--accent)!important;box-shadow:0 0 0 3px rgba(214,255,63,.12)}.test-modal button{margin-top:18px;width:100%;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06100b;border:none;padding:12px;border-radius:14px;cursor:pointer;font-weight:950;box-shadow:var(--glow)}
+.section-title{color:var(--txt);font-size:1.05rem;margin:26px 0 12px;font-weight:900;letter-spacing:-.04em}.section-title:before{content:"▸";color:var(--accent);margin-right:8px}.warmup{background:linear-gradient(90deg,rgba(0,245,160,.13),rgba(255,255,255,.035));border:1px solid rgba(0,245,160,.22);border-left:4px solid var(--accent2);color:var(--txt2);padding:10px 13px;border-radius:14px;font-size:.83rem;margin-bottom:8px;line-height:1.35}.btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06100b;border:none;padding:11px 16px;border-radius:14px;cursor:pointer;font-weight:950;font-size:.86rem;box-shadow:var(--glow);transition:.2s}.btn:hover{transform:translateY(-2px)}.btn.alt{background:rgba(255,255,255,.08);color:var(--txt);border:1px solid var(--border);box-shadow:none}.back-btn{background:rgba(255,255,255,.06);border:1px solid var(--border);color:var(--txt2);padding:9px 14px;border-radius:14px;cursor:pointer;font-size:.82rem;margin-bottom:16px;font-weight:800}.back-btn:hover{color:var(--txt);border-color:rgba(214,255,63,.42)}.hidden{display:none}
+@media(max-width:760px){header{padding:28px 18px 88px}nav{border-radius:22px;justify-content:center}nav button{padding:10px 12px;font-size:.78rem}main{padding:22px 14px 190px}.weeks-grid{grid-template-columns:1fr}.days-list{grid-template-columns:1fr}.station-row{grid-template-columns:1fr}.timer-box{left:14px;right:14px;bottom:14px;width:auto;border-radius:22px}.timer-display{font-size:2.35rem}.actual-input input{width:100%}}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>H.E.R.O. GOLD</h1>
+  <div class="sub">IFBB Fitness Challenge · Plan de 16 semanas · Calistenia + Gym + Pliometría</div>
+</header>
+
+<nav>
+  <button class="nav-btn active" data-view="dashboard">Inicio</button>
+  <button class="nav-btn" data-view="plan">Plan 16 Semanas</button>
+  <button class="nav-btn" data-view="session">Sesión del Día</button>
+  <button class="nav-btn" data-view="progress">Progreso</button>
+  <button class="nav-btn" data-view="scores">HERO Score</button>
+</nav>
+
+<main id="content"></main>
+
+<!-- Temporizador flotante -->
+<div class="timer-box" id="timer-box">
+  <button id="sound-toggle" onclick="Sound.toggle()" title="Activar/desactivar sonido" style="position:absolute;right:14px;top:12px;background:rgba(255,255,255,.08);border:1px solid var(--border);color:var(--txt);border-radius:999px;width:34px;height:30px;cursor:pointer">🔊</button>
+  <div class="timer-label" id="timer-label">Temporizador</div>
+  <div class="timer-display" id="timer-display">00:00</div>
+  <div class="timer-btns">
+    <button onclick="Timer.start2min()">2:00</button>
+    <button onclick="Timer.startRest()">Descanso</button>
+    <button onclick="Timer.startEMOM()">EMOM</button>
+    <button class="stop" onclick="Timer.stop()">Stop</button>
+  </div>
+  <div class="timer-btns" style="margin-top:6px">
+    <button class="alt" onclick="Timer.startCustom(60)">1:00</button>
+    <button class="alt" onclick="Timer.startCustom(90)">1:30</button>
+    <button class="alt" onclick="Timer.startCustom(180)">3:00</button>
+    <button class="alt" onclick="Timer.startCustom(600)">10:00</button>
+  </div>
+</div>
+
+<!-- Modal para registrar test -->
+<div class="test-modal" id="test-modal">
+  <form id="test-form">
+    <h2 style="color:var(--accent)">Registrar Test de Estación</h2>
+    <label>Estación</label>
+    <select id="t-station" style="width:100%;background:var(--bg);border:1px solid var(--border);color:var(--txt);border-radius:4px;padding:7px">
+      <option value="pull_ups">Pull-ups estrictos</option>
+      <option value="kb_squat_pull">KB Squat & Pull 32kg</option>
+      <option value="dips">Dips</option>
+      <option value="walking_lunges">Walking Lunges 50kg</option>
+      <option value="toes_to_bar">Toes-to-Bar</option>
+      <option value="devil_press">Devil Press 2x15kg</option>
+    </select>
+    <label>Semana (opcional)</label>
+    <input type="number" id="t-week" min="1" max="16" placeholder="1">
+    <label>Reps válidas</label>
+    <input type="number" id="t-valid" min="0">
+    <label>Reps nulas</label>
+    <input type="number" id="t-invalid" min="0" value="0">
+    <label>RPE (1-10)</label>
+    <input type="number" id="t-rpe" min="1" max="10" value="7">
+    <label>Dolor de hombro (0-10)</label>
+    <input type="number" id="t-shoulder" min="0" max="10" value="0">
+    <label>Notas técnicas</label>
+    <textarea id="t-notes" rows="2"></textarea>
+    <button type="submit">Guardar Test</button>
+  </form>
+</div>
+
+<script>
+// ===== Estado =====
+let planCache = null;
+let soundEnabled = localStorage.getItem('hero_sound_enabled') !== 'false';
+
+// ===== Sistema de sonido H.E.R.O. =====
+const Sound = {
+  ctx: null,
+  ensure() {
+    if (!this.ctx) this.ctx = new (window.AudioContext || window.webkitAudioContext)();
+    if (this.ctx.state === 'suspended') this.ctx.resume();
+    return this.ctx;
+  },
+  tone(freq=880, dur=0.14, type='sine', gain=0.08, delay=0) {
+    if (!soundEnabled) return;
+    try {
+      const ctx = this.ensure();
+      const osc = ctx.createOscillator();
+      const g = ctx.createGain();
+      osc.type = type;
+      osc.frequency.setValueAtTime(freq, ctx.currentTime + delay);
+      g.gain.setValueAtTime(0.0001, ctx.currentTime + delay);
+      g.gain.exponentialRampToValueAtTime(gain, ctx.currentTime + delay + 0.012);
+      g.gain.exponentialRampToValueAtTime(0.0001, ctx.currentTime + delay + dur);
+      osc.connect(g); g.connect(ctx.destination);
+      osc.start(ctx.currentTime + delay);
+      osc.stop(ctx.currentTime + delay + dur + 0.02);
+    } catch(e) {}
+  },
+  start() { this.tone(440,.08,'triangle',.055); this.tone(660,.10,'triangle',.065,.08); },
+  countdown() { this.tone(980,.075,'square',.045); },
+  finish() { this.tone(660,.12,'sawtooth',.07); this.tone(880,.12,'sawtooth',.075,.13); this.tone(1175,.22,'sine',.08,.28); },
+  check() { this.tone(740,.06,'triangle',.05); this.tone(1100,.08,'triangle',.055,.055); },
+  uncheck() { this.tone(320,.08,'triangle',.045); },
+  save() { this.tone(523,.08,'sine',.05); this.tone(784,.12,'sine',.06,.08); },
+  warning() { this.tone(220,.12,'square',.055); this.tone(220,.12,'square',.055,.16); },
+  toggle() {
+    soundEnabled = !soundEnabled;
+    localStorage.setItem('hero_sound_enabled', soundEnabled ? 'true' : 'false');
+    this.save();
+    const btn = document.getElementById('sound-toggle');
+    if (btn) btn.textContent = soundEnabled ? '🔊' : '🔇';
+  }
+};
+
+const API = {
+  plan: '/api/plan',
+  week: (w) => `/api/week/${w}`,
+  session: (w, d) => `/api/session/${w}/${d}`,
+  save: '/api/save',
+  tests: '/api/station_tests',
+  progress: '/api/progress',
+  heroScore: '/api/hero_score',
+};
+
+// ===== Persistencia local-first: IndexedDB =====
+const LocalDB = {
+  db: null,
+  async open() {
+    if (this.db) return this.db;
+    return new Promise((resolve, reject) => {
+      const req = indexedDB.open('hero_gold_db', 1);
+      req.onupgradeneeded = () => {
+        const db = req.result;
+        if (!db.objectStoreNames.contains('kv')) db.createObjectStore('kv');
+      };
+      req.onsuccess = () => { this.db = req.result; resolve(this.db); };
+      req.onerror = () => reject(req.error);
+    });
+  },
+  async get(key, fallback=null) {
+    const db = await this.open();
+    return new Promise(resolve => {
+      const tx = db.transaction('kv', 'readonly');
+      const req = tx.objectStore('kv').get(key);
+      req.onsuccess = () => resolve(req.result ?? fallback);
+      req.onerror = () => resolve(fallback);
+    });
+  },
+  async set(key, value) {
+    const db = await this.open();
+    return new Promise(resolve => {
+      const tx = db.transaction('kv', 'readwrite');
+      tx.objectStore('kv').put(value, key);
+      tx.oncomplete = () => resolve(true);
+      tx.onerror = () => resolve(false);
+    });
+  },
+  async data() {
+    try {
+      const ls = localStorage.getItem('hero_data_backup');
+      if (ls) return JSON.parse(ls);
+    } catch(e) {}
+    return await this.get('hero_data', {sessions:{}, tests:{}, scores:[], updated_at:null});
+  },
+  async saveData(data) {
+    data.updated_at = new Date().toISOString();
+    try { localStorage.setItem('hero_data_backup', JSON.stringify(data)); } catch(e) {}
+    // Persistencia secundaria en IndexedDB sin bloquear la UI.
+    this.set('hero_data', data).catch(() => {});
+    return true;
+  },
+  async clear() {
+    return await this.saveData({sessions:{}, tests:{}, scores:[], updated_at:new Date().toISOString()});
+  }
+};
+
+async function getPlanBundle() {
+  if (planCache) return planCache;
+  try {
+    const r = await fetch('/api/plan');
+    if (r.ok) {
+      planCache = await r.json();
+      return planCache;
+    }
+  } catch(e) {}
+  const r = await fetch('/plan.json');
+  planCache = await r.json();
+  return planCache;
+}
+
+async function localProgress() {
+  const data = await LocalDB.data();
+  let completedSessions = 0;
+  let completedExercises = 0;
+  Object.values(data.sessions || {}).forEach(v => {
+    if (Object.values(v.completed || {}).some(Boolean)) completedSessions++;
+    completedExercises += Object.values(v.completed || {}).filter(Boolean).length;
+  });
+  const stationBest = {};
+  Object.entries(data.tests || {}).forEach(([st, entries]) => {
+    if (entries && entries.length) {
+      const best = entries.reduce((a,b) => ((b.hero_score ?? (b.reps_valid-b.reps_invalid)) > (a.hero_score ?? (a.reps_valid-a.reps_invalid))) ? b : a, entries[0]);
+      stationBest[st] = {best_reps: best.reps_valid, best_score: best.hero_score, latest: entries[entries.length-1], history: entries};
+    }
+  });
+  return {sessions_done: completedSessions, sessions_total: 80, exercises_done: completedExercises, exercises_total: 416, station_best: stationBest};
+}
+
+async function localHeroScore() {
+  const data = await LocalDB.data();
+  const latest = {};
+  Object.entries(data.tests || {}).forEach(([st, entries]) => { if (entries && entries.length) latest[st] = entries[entries.length-1]; });
+  const total_valid = Object.values(latest).reduce((s,e) => s + (e.reps_valid || 0), 0);
+  const total_invalid = Object.values(latest).reduce((s,e) => s + (e.reps_invalid || 0), 0);
+  return {total_valid, total_invalid, score: total_valid - total_invalid, per_station: latest};
+}
+
+async function fetchJSON(url) {
+  if (url === API.plan) return await getPlanBundle();
+  if (url.startsWith('/api/week/')) {
+    const w = url.split('/').pop();
+    const p = await getPlanBundle();
+    return {week: parseInt(w), block: p.plan[w].block, week_label: p.plan[w].week_label, days: p.plan[w].days};
+  }
+  if (url.startsWith('/api/session/')) {
+    const parts = url.split('/');
+    const week = parts[3], day = parseInt(parts[4]);
+    const p = await getPlanBundle();
+    const d = p.plan[week].days[day-1];
+    const data = await LocalDB.data();
+    return {week: parseInt(week), day, day_name: d.day, focus: d.focus, warmup: d.warmup, exercises: d.exercises, saved: data.sessions[`w${week}_${day}`] || {}};
+  }
+  if (url === API.tests) {
+    const data = await LocalDB.data();
+    const p = await getPlanBundle();
+    return {tests: data.tests || {}, stations: p.stations, goals: p.goals || {}};
+  }
+  if (url === API.progress) return await localProgress();
+  if (url === API.heroScore) return await localHeroScore();
+  const r = await fetch(url);
+  return r.json();
+}
+
+async function postJSON(url, body) {
+  if (url === API.save) {
+    const data = await LocalDB.data();
+    const key = `w${body.week}_${body.day}`;
+    data.sessions[key] = {completed: body.completed || {}, reps_log: body.reps_log || {}, date: new Date().toISOString()};
+    await LocalDB.saveData(data);
+    return {ok:true, local:true};
+  }
+  if (url === API.tests) {
+    const data = await LocalDB.data();
+    const entry = {...body, date: new Date().toISOString()};
+    entry.hero_score = (entry.reps_valid || 0) - (entry.reps_invalid || 0);
+    data.tests[body.station] = data.tests[body.station] || [];
+    data.tests[body.station].push(entry);
+    await LocalDB.saveData(data);
+    return {ok:true, entry, local:true};
+  }
+  const r = await fetch(url, {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  return r.json();
+}
+
+async function exportHeroBackup() {
+  const data = await LocalDB.data();
+  const blob = new Blob([JSON.stringify({version:1, app:'HERO Gold', exported_at:new Date().toISOString(), data}, null, 2)], {type:'application/json'});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url; a.download = `hero-gold-backup-${new Date().toISOString().slice(0,10)}.json`; a.click();
+  URL.revokeObjectURL(url);
+  Sound.save();
+}
+
+function importHeroBackupFile(input) {
+  const file = input.files && input.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = async () => {
+    try {
+      const payload = JSON.parse(reader.result);
+      const data = payload.data || payload;
+      if (!data.sessions || !data.tests) throw new Error('Formato inválido');
+      await LocalDB.saveData(data);
+      Sound.finish();
+      alert('✓ Backup importado correctamente');
+      renderView(document.querySelector('.nav-btn.active').dataset.view);
+    } catch(e) {
+      Sound.warning();
+      alert('No se pudo importar el backup: ' + e.message);
+    }
+  };
+  reader.readAsText(file);
+}
+
+async function clearLocalProgress() {
+  if (!confirm('¿Seguro que quieres borrar TODO el progreso local de esta app?')) return;
+  await LocalDB.clear();
+  Sound.warning();
+  renderView(document.querySelector('.nav-btn.active').dataset.view);
+}
+
+// ===== Temporizador =====
+const Timer = {
+  interval: null,
+  totalSec: 0,
+  remaining: 0,
+  emomMode: false,
+  emomInterval: 60,
+
+  render() {
+    const m = Math.floor(this.remaining/60);
+    const s = this.remaining%60;
+    document.getElementById('timer-display').textContent = 
+      String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+    document.getElementById('timer-display').style.color = 
+      this.remaining < 10 ? 'var(--bad)' : 'var(--accent)';
+  },
+  start(sec, label) {
+    this.stop();
+    Sound.start();
+    this.totalSec = sec;
+    this.remaining = sec;
+    document.getElementById('timer-label').textContent = label;
+    this.render();
+    this.interval = setInterval(() => {
+      this.remaining--;
+      if (this.remaining > 0 && this.remaining <= 5) Sound.countdown();
+      if (this.remaining <= 0) {
+        this.remaining = 0;
+        this.render();
+        Sound.finish();
+        clearInterval(this.interval);
+        if (this.emomMode) {
+          setTimeout(() => {
+            this.remaining = this.emomInterval;
+            this.render();
+            this.start(this.emomInterval, `EMOM ${this.emomInterval}s`);
+          }, 650);
+        }
+        return;
+      }
+      this.render();
+    }, 1000);
+  },
+  beep() { Sound.finish(); },
+  start2min() { this.emomMode = false; this.start(120, 'Estación 2:00'); },
+  startRest() { this.emomMode = false; this.start(120, 'Descanso/Transición'); },
+  startEMOM() { 
+    const sec = prompt('EMOM cada X segundos:', '60');
+    if (sec) {
+      this.emomMode = true;
+      this.emomInterval = parseInt(sec);
+      this.start(parseInt(sec), `EMOM ${sec}s`);
+    }
+  },
+  startCustom(sec) { this.emomMode = false; this.start(sec, `${Math.floor(sec/60)}:${String(sec%60).padStart(2,'0')}`); },
+  stop() {
+    if (this.interval) clearInterval(this.interval);
+    this.emomMode = false;
+    this.remaining = 0;
+    this.render();
+    document.getElementById('timer-label').textContent = 'Temporizador';
+  }
+};
+
+// ===== Navegación =====
+document.querySelectorAll('.nav-btn').forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const view = btn.dataset.view;
+    renderView(view);
+  };
+});
+
+function renderView(view) {
+  const content = document.getElementById('content');
+  if (view === 'dashboard') content.innerHTML = dashboardHTML();
+  else if (view === 'plan') renderPlan();
+  else if (view === 'session') renderSessionPicker();
+  else if (view === 'progress') renderProgress();
+  else if (view === 'scores') renderScores();
+}
+
+// ===== Dashboard =====
+async function loadProgressData() {
+  return await fetchJSON(API.progress);
+}
+
+function dashboardHTML() {
+  return `
+    <div class="block">
+      <h2>Bienvenido a H.E.R.O. GOLD</h2>
+      <div class="goal">Tu plan de 16 semanas para competir en IFBB Fitness Challenge nivel Gold.</div>
+    </div>
+    <div class="block">
+      <h2>¿Qué significa H.E.R.O.?</h2>
+      <div style="margin-top:8px">
+        <p><b style="color:var(--accent)">H</b> — High-Performance Hybrid Strength: fuerza híbrida de alto rendimiento (calistenia + gym).</p>
+        <p style="margin-top:6px"><b style="color:var(--accent)">E</b> — Efficiency Under Fatigue: mantener técnica válida durante 2 minutos bajo fatiga.</p>
+        <p style="margin-top:6px"><b style="color:var(--accent)">R</b> — Reactive Power & Resilience: potencia repetida + resiliencia articular.</p>
+        <p style="margin-top:6px"><b style="color:var(--accent)">O</b> — Operational Competition Mastery: simulación real bajo reglas IFBB.</p>
+      </div>
+    </div>
+    <div class="block">
+      <h2>Estaciones Gold (las 6 que debes dominar)</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin-top:10px">
+        <div class="stat"><div class="val" style="font-size:1rem">Pull-ups</div><div class="lbl">Estrictos</div></div>
+        <div class="stat"><div class="val" style="font-size:1rem">KB Squat&Pull</div><div class="lbl">32 kg</div></div>
+        <div class="stat"><div class="val" style="font-size:1rem">Dips</div><div class="lbl">Paralelas</div></div>
+        <div class="stat"><div class="val" style="font-size:1rem">Walking Lunges</div><div class="lbl">50 kg</div></div>
+        <div class="stat"><div class="val" style="font-size:1rem">Toes-to-Bar</div><div class="lbl">Core + agarre</div></div>
+        <div class="stat"><div class="val" style="font-size:1rem">Devil Press</div><div class="lbl">2x15 kg</div></div>
+      </div>
+    </div>
+    <div id="dash-progress"></div>
+    <div class="block">
+      <h2>Acciones rápidas</h2>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
+        <button class="btn" onclick="document.querySelector('[data-view=plan]').click()">Ver Plan</button>
+        <button class="btn alt" onclick="openTestModal()">Registrar Test</button>
+        <button class="btn alt" onclick="document.querySelector('[data-view=scores]').click()">Ver HERO Score</button>
+        <button class="btn alt" onclick="exportHeroBackup()">Exportar Backup</button>
+        <label class="btn alt" style="display:inline-flex;align-items:center;gap:6px;cursor:pointer">Importar Backup
+          <input type="file" accept="application/json" onchange="importHeroBackupFile(this)" style="display:none">
+        </label>
+      </div>
+      <div class="goal" style="margin-top:12px">Modo local-first activo: tu progreso se guarda en este dispositivo usando IndexedDB. Exporta backups para máxima seguridad.</div>
+    </div>
+  `;
+}
+
+// ===== Plan (16 semanas) =====
+async function renderPlan() {
+  const content = document.getElementById('content');
+  content.innerHTML = '<div class="block"><h2>Cargando plan...</h2></div>';
+  if (!planCache) planCache = await fetchJSON(API.plan);
+  let html = '';
+  for (const bkey in planCache.blocks) {
+    const b = planCache.blocks[bkey];
+    html += `<div class="block">
+      <h2>${b.name}</h2>
+      <div class="goal">${b.goal}</div>
+      <div class="weeks-grid">`;
+    b.weeks.forEach(w => {
+      const wd = planCache.plan[String(w)];
+      html += `<div class="week-card" onclick="renderWeek(${w})">
+        <div class="wnum">${w}</div>
+        <div class="label">${wd.week_label}</div>
+        <div class="block-tag">${b.name.split('—')[0].trim()}</div>
+      </div>`;
+    });
+    html += `</div></div>`;
+  }
+  content.innerHTML = html;
+}
+
+async function renderWeek(weekNum) {
+  const content = document.getElementById('content');
+  const w = await fetchJSON(API.week(weekNum));
+  let html = `<button class="back-btn" onclick="document.querySelector('[data-view=plan]').click()">← Volver al plan</button>`;
+  html += `<div class="block">
+    <h2>Semana ${weekNum} · ${w.week_label}</h2>
+    <div class="goal">Bloque: ${w.block}</div>
+    <div class="days-list">`;
+  w.days.forEach((d, i) => {
+    html += `<div class="day-card" onclick="renderSession(${weekNum}, ${i+1})">
+      <div class="dn">${d.day}</div>
+      <div class="focus">${d.focus}</div>
+      <div class="meta"><span>${d.exercises.length} ejercicios</span><span>Ver →</span></div>
+    </div>`;
+  });
+  html += `</div></div>`;
+  content.innerHTML = html;
+}
+
+// ===== Sesión =====
+async function renderSessionPicker() {
+  const content = document.getElementById('content');
+  if (!planCache) planCache = await fetchJSON(API.plan);
+  let html = `<div class="block"><h2>Selecciona tu sesión</h2><div class="goal">Elige semana y día para ver el detalle y marcar completados.</div>`;
+  html += `<div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px">
+    <select id="pick-week" style="background:var(--bg);border:1px solid var(--border);color:var(--txt);padding:8px;border-radius:6px">`;
+  for (let i=1;i<=16;i++) html += `<option value="${i}">Semana ${i}</option>`;
+  html += `</select></div>`;
+  html += `<div class="days-list" id="session-days"></div></div>`;
+  content.innerHTML = html;
+  document.getElementById('pick-week').onchange = async (e) => {
+    const w = parseInt(e.target.value);
+    const wd = await fetchJSON(API.week(w));
+    let dh = '';
+    const dayNames = ['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
+    wd.days.forEach((d, i) => {
+      dh += `<div class="day-card" onclick="renderSession(${w}, ${i+1})">
+        <div class="dn">${d.day}</div>
+        <div class="focus">${d.focus}</div>
+        <div class="meta"><span>${d.exercises.length} ejercicios</span><span>→</span></div>
+      </div>`;
+    });
+    document.getElementById('session-days').innerHTML = dh;
+  };
+  document.getElementById('pick-week').dispatchEvent(new Event('change'));
+}
+
+async function renderSession(week, day) {
+  const content = document.getElementById('content');
+  const s = await fetchJSON(API.session(week, day));
+  const saved = s.saved || {};
+  const completed = saved.completed || {};
+  const repsLog = saved.reps_log || {};
+  
+  let html = `<button class="back-btn" onclick="document.querySelector('[data-view=session]').click()">← Volver</button>`;
+  html += `<div class="block">
+    <h2>Semana ${week} · ${s.day_name}</h2>
+    <div class="goal">${s.focus}</div>`;
+  
+  // Warmup
+  if (s.warmup && s.warmup.length) {
+    html += `<div class="section-title">Calentamiento</div>`;
+    s.warmup.forEach(w => { html += `<div class="warmup">▸ ${w}</div>`; });
+  }
+  
+  html += `<div class="section-title" style="margin-top:16px">Ejercicios</div>`;
+  s.exercises.forEach((ex, idx) => {
+    const isDone = completed[String(idx)] || false;
+    const cls = isDone ? "ex-item done" : "ex-item";
+    const extraCls = ex.category === 'test' ? ' test' : (ex.is_rest ? ' rest' : '');
+    html += `<div class="${cls}${extraCls}" id="ex-${idx}">
+      <div class="ex-row">
+        <input type="checkbox" ${isDone?'checked':''} onchange="toggleExercise(${week},${day},${idx},this.checked)" />
+        <div class="ex-info">
+          <div><span class="ex-name">${ex.name}</span>
+          <span class="ex-target">${ex.sets} x ${ex.reps}</span></div>`;
+    if (ex.rest_sec && !ex.is_station) html += `<div class="ex-sets">Descanso: ${ex.rest_sec}s</div>`;
+    if (ex.is_station) html += `<div class="ex-sets">⏱ ESTACIÓN · ${ex.station_sec}s — usa el temporizador 2:00</div>`;
+    if (ex.is_rest) html += `<div class="ex-sets">Descanso controlado · 2:00</div>`;
+    if (ex.notes) html += `<div class="ex-notes">📝 ${ex.notes}</div>`;
+    html += `<div class="actual-input">
+      <label>Reps reales:</label>
+      <input type="text" placeholder="${ex.reps}" value="${(repsLog[String(idx)]||{}).actual||''}" onblur="saveReps(${week},${day},${idx},this.value,'actual')" />
+      <input type="text" placeholder="Notas" value="${(repsLog[String(idx)]||{}).notes||''}" onblur="saveReps(${week},${day},${idx},this.value,'notes')" />
+      <button class="btn alt mark-btn" data-week="${week}" data-day="${day}" data-idx="${idx}" data-checked="${!isDone}" style="padding:7px 10px;font-size:.74rem">${isDone ? 'Desmarcar' : 'Completar'}</button>
+    </div>`;
+    // Si es test, mostrar botón para registrar como test oficial
+    if (ex.is_station && ex.station_sec) {
+      html += `<button class="btn" style="margin-top:6px;font-size:.78rem;padding:5px 10px" 
+        onclick="registerStationFromSession('${ex.name}')">Registrar como test oficial →</button>`;
+    }
+    html += `</div></div></div>`;
+  });
+  
+  html += `<button class="btn" style="margin-top:14px" onclick="saveAll(${week},${day})">Guardar sesión completa</button>`;
+  html += `</div>`;
+  content.innerHTML = html;
+}
+
+async function toggleExercise(week, day, idx, checked) {
+  checked ? Sound.check() : Sound.uncheck();
+  const r = await fetchJSON(API.session(week, day));
+  const saved = r.saved || {};
+  const completed = saved.completed || {};
+  completed[String(idx)] = checked;
+  await postJSON(API.save, {week, day, completed, reps_log: saved.reps_log || {}});
+}
+
+async function markExerciseExplicit(week, day, idx, checked) {
+  await toggleExercise(week, day, idx, checked);
+  await renderSession(week, day);
+}
+async function saveReps(week, day, idx, value, field) {
+  const r = await fetchJSON(API.session(week, day));
+  const saved = r.saved || {};
+  const repsLog = saved.reps_log || {};
+  if (!repsLog[String(idx)]) repsLog[String(idx)] = {};
+  repsLog[String(idx)][field] = value;
+  await postJSON(API.save, {week, day, completed: saved.completed || {}, reps_log: repsLog});
+}
+async function saveAll(week, day) {
+  Sound.save();
+  alert('✓ Sesión guardada');
+}
+
+function registerStationFromSession(exName) {
+  openTestModal();
+  const map = {
+    'Pull-ups': 'pull_ups', 'Dips': 'dips', 'Toes-to-Bar': 'toes_to_bar',
+    'Walking Lunges': 'walking_lunges', 'Walking Lunges 50kg': 'walking_lunges',
+    'Devil Press': 'devil_press', 'KB Squat & Pull': 'kb_squat_pull', 'KB Squat & Pull 32kg': 'kb_squat_pull'
+  };
+  for (const k in map) {
+    if (exName.includes(k)) { document.getElementById('t-station').value = map[k]; break; }
+  }
+}
+
+// ===== Progreso =====
+async function renderProgress() {
+  const content = document.getElementById('content');
+  const [p, score] = await Promise.all([fetchJSON(API.progress), fetchJSON(API.heroScore)]);
+  let html = `<div class="block">
+    <h2>Progreso General</h2>
+    <div class="stat-grid">
+      <div class="stat"><div class="val">${p.sessions_done}/${p.sessions_total}</div><div class="lbl">Sesiones completadas</div></div>
+      <div class="stat"><div class="val">${p.exercises_done}/${p.exercises_total}</div><div class="lbl">Ejercicios completados</div></div>
+      <div class="stat"><div class="val">${score.score}</div><div class="lbl">HERO Score (último test)</div></div>
+      <div class="stat"><div class="val">${Math.round(p.exercises_done/p.exercises_total*100)}%</div><div class="lbl">Completado</div></div>
+    </div>
+    <div class="progress-bar"><div style="width:${p.exercises_done/p.exercises_total*100}%"></div></div>
+  </div>`;
+  html += `<div class="block"><h2>Marcas por Estación</h2>`;
+  const goals = (await fetchJSON(API.tests)).goals || {};
+  const stMap = {pull_ups:'Pull-ups',kb_squat_pull:'KB Squat & Pull',dips:'Dips',walking_lunges:'Walking Lunges',toes_to_bar:'Toes-to-Bar',devil_press:'Devil Press'};
+  for (const st in stMap) {
+    const best = p.station_best[st];
+    const g = goals[st] || {};
+    html += `<div class="station-row">
+      <div class="st-name">${stMap[st]}</div>
+      <div class="st-best">${best ? best.best_reps + ' reps' : '—'}</div>
+      <div class="st-goal">${g.target||''}</div>
+      <div class="goal-line">Meta: ${g.target||'Sin meta'} | Competitivo: ${g.competitive||'-'}</div>
+    </div>`;
+  }
+  html += `</div>`;
+  content.innerHTML = html;
+}
+
+// ===== Scores / Tests =====
+async function renderScores() {
+  const content = document.getElementById('content');
+  const [data, score] = await Promise.all([fetchJSON(API.tests), fetchJSON(API.heroScore)]);
+  let html = `<div class="block">
+    <h2>HERO Score</h2>
+    <div class="goal">Suma de reps válidas de tu último test completo (6 estaciones). Penalización por reps nulas.</div>
+    <div class="stat-grid">
+      <div class="stat"><div class="val">${score.total_valid}</div><div class="lbl">Reps válidas</div></div>
+      <div class="stat"><div class="val">${score.total_invalid}</div><div class="lbl">Reps nulas</div></div>
+      <div class="stat"><div class="val" style="color:${score.score>0?'var(--ok)':'var(--bad)'}">${score.score}</div><div class="lbl">HERO Score</div></div>
+    </div>
+    <button class="btn" style="margin-top:10px" onclick="openTestModal()">Registrar nuevo test</button>
+  </div>`;
+  html += `<div class="block"><h2>Historial por estación</h2>`;
+  const stMap = {pull_ups:'Pull-ups',kb_squat_pull:'KB Squat & Pull',dips:'Dips',walking_lunges:'Walking Lunges',toes_to_bar:'Toes-to-Bar',devil_press:'Devil Press'};
+  for (const st in stMap) {
+    const entries = data.tests[st] || [];
+    if (!entries.length) continue;
+    html += `<div class="section-title">${stMap[st]}</div>`;
+    entries.slice().reverse().forEach(e => {
+      const d = new Date(e.date).toLocaleDateString('es');
+      html += `<div style="background:var(--bg2);padding:8px;border-radius:4px;margin-bottom:6px;font-size:.82rem">
+        <b style="color:var(--accent)">${e.reps_valid} válidas</b> · ${e.reps_invalid} nulas · RPE ${e.rpe} · Hombro ${e.shoulder} · ${d}
+        ${e.notes ? '<br><span style="color:var(--txt2)">'+e.notes+'</span>' : ''}
+      </div>`;
+    });
+  }
+  html += `</div>`;
+  content.innerHTML = html;
+}
+
+// ===== Modal de test =====
+function openTestModal() {
+  document.getElementById('test-modal').classList.add('show');
+}
+document.getElementById('test-modal').onclick = (e) => {
+  if (e.target.id === 'test-modal') document.getElementById('test-modal').classList.remove('show');
+};
+document.getElementById('test-form').onsubmit = async (e) => {
+  e.preventDefault();
+  const body = {
+    station: document.getElementById('t-station').value,
+    week: parseInt(document.getElementById('t-week').value) || null,
+    reps_valid: parseInt(document.getElementById('t-valid').value) || 0,
+    reps_invalid: parseInt(document.getElementById('t-invalid').value) || 0,
+    rpe: parseInt(document.getElementById('t-rpe').value) || 5,
+    shoulder: parseInt(document.getElementById('t-shoulder').value) || 0,
+    notes: document.getElementById('t-notes').value,
+  };
+  await postJSON(API.tests, body);
+  Sound.finish();
+  document.getElementById('test-modal').classList.remove('show');
+  e.target.reset();
+  alert('✓ Test registrado');
+  const activeView = document.querySelector('.nav-btn.active').dataset.view;
+  renderView(activeView);
+};
+
+// ===== Init =====
+document.addEventListener('click', async (e) => {
+  const btn = e.target.closest('.mark-btn');
+  if (!btn) return;
+  e.preventDefault();
+  await markExerciseExplicit(
+    parseInt(btn.dataset.week, 10),
+    parseInt(btn.dataset.day, 10),
+    parseInt(btn.dataset.idx, 10),
+    btn.dataset.checked === 'true'
+  );
+});
+
+renderView('dashboard');
+const soundBtn = document.getElementById('sound-toggle');
+if (soundBtn) soundBtn.textContent = soundEnabled ? '🔊' : '🔇';
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js').catch(() => {});
+  });
+}
+</script>
+</body>
+</html>

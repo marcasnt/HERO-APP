@@ -1,0 +1,20 @@
+{
+  "name": "H.E.R.O. Gold Fitness Challenge",
+  "short_name": "HERO Gold",
+  "description": "App de seguimiento del método H.E.R.O. para IFBB Fitness Challenge Gold.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#05070d",
+  "theme_color": "#05070d",
+  "categories": ["fitness", "sports", "health", "productivity"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

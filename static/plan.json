@@ -1,0 +1,4532 @@
+{
+  "plan": {
+    "1": {
+      "block": "Bloque 1 — Base Gold técnica y estructural",
+      "week_label": "Semana 1 — Test inicial HERO Baseline",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + TTB técnico (test pull-ups 2:00)",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups estrictos",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": "Codos bloqueados, barbilla clara, sin kip."
+            },
+            {
+              "name": "Pull-ups pausa abajo",
+              "sets": 4,
+              "reps": "4",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": "Pausa 1s colgadura."
+            },
+            {
+              "name": "Remo con barra",
+              "sets": 4,
+              "reps": "8-10",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Jalón/remo unilateral",
+              "sets": 3,
+              "reps": "12",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Hanging knee raises",
+              "sets": 3,
+              "reps": "10",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar limpios",
+              "sets": 6,
+              "reps": "3-5",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": "Ambos pies simultáneo."
+            },
+            {
+              "name": "Hollow body hold",
+              "sets": 4,
+              "reps": "20-30s",
+              "rest_sec": 60,
+              "category": "core",
+              "notes": "Espalda pegada al suelo."
+            },
+            {
+              "name": "HERO Baseline: Pull-ups 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": "Registra SOLO reps válidas.",
+              "is_station": true,
+              "station_sec": 120
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges (base técnica)",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Sentadilla frontal/trasera",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 180,
+              "category": "pierna",
+              "notes": "Profundidad completa."
+            },
+            {
+              "name": "Walking lunges barra (20-30kg)",
+              "sets": 4,
+              "reps": "20-30 pasos",
+              "rest_sec": 150,
+              "category": "pierna",
+              "notes": "Rodilla toca suelo. Técnica primero."
+            },
+            {
+              "name": "Peso muerto rumano",
+              "sets": 4,
+              "reps": "8",
+              "rest_sec": 120,
+              "category": "pierna",
+              "notes": ""
+            },
+            {
+              "name": "Bulgarian split squat",
+              "sets": 3,
+              "reps": "8/pierna",
+              "rest_sec": 90,
+              "category": "pierna",
+              "notes": ""
+            },
+            {
+              "name": "Gemelos + tibial",
+              "sets": 3,
+              "reps": "20",
+              "rest_sec": 60,
+              "category": "pierna",
+              "notes": ""
+            },
+            {
+              "name": "Zona 2 aeróbico",
+              "sets": 1,
+              "reps": "20-30 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": "Bici/remo/caminata. Respira nasal."
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips (test dips 2:00 70%)",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips estrictos",
+              "sets": 5,
+              "reps": "8",
+              "rest_sec": 150,
+              "category": "empuje",
+              "notes": "Pausa 1s arriba. Piernas al frente. Sin balanceo."
+            },
+            {
+              "name": "Dips pausa arriba",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "empuje",
+              "notes": "Bloqueo visible."
+            },
+            {
+              "name": "Press militar moderado",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 120,
+              "category": "empuje",
+              "notes": "Sin piernas. Codos ligeramente al frente."
+            },
+            {
+              "name": "Flexiones tempo 3-1-1",
+              "sets": 3,
+              "reps": "12-15",
+              "rest_sec": 90,
+              "category": "empuje",
+              "notes": "Bajada 3s."
+            },
+            {
+              "name": "Tríceps cuerda/banda",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "empuje",
+              "notes": ""
+            },
+            {
+              "name": "Test Dips 2:00 al 70%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": "No al fallo. Ritmo sostenible.",
+              "is_station": true,
+              "station_sec": 120
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press (test Devil 2:00 60-70%)",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "Box jumps / squat jumps",
+              "sets": 5,
+              "reps": "3",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": "Aterriza suave."
+            },
+            {
+              "name": "KB Squat & Pull técnico (24kg)",
+              "sets": 5,
+              "reps": "8-10",
+              "rest_sec": 90,
+              "category": "metabólico",
+              "notes": "Toca suelo + extensión + tirón pecho."
+            },
+            {
+              "name": "Devil Press segmentado (2x10kg)",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "metabólico",
+              "notes": "No snatch directo."
+            },
+            {
+              "name": "KB swings",
+              "sets": 5,
+              "reps": "12",
+              "rest_sec": 60,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Farmer carry",
+              "sets": 4,
+              "reps": "30-40m",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            },
+            {
+              "name": "Test Devil Press 2:00 al 60-70%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": "Registra reps y sensación de hombros.",
+              "is_station": true,
+              "station_sec": 120
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Simulación parcial A (Pull / KB / Dips)",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "TEST Pull-ups 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": "HERO BASELINE. Registra reps válidas.",
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "TEST KB Squat & Pull 32kg 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": "Registra reps válidas.",
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "TEST Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": "Registra reps válidas.",
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "2": {
+      "block": "Bloque 1 — Base Gold técnica y estructural",
+      "week_label": "Semana 2 — Test parcial B (Lunges/TTB/Devil) + volumen técnico",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups estrictos",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Pull-ups pausa",
+              "sets": 4,
+              "reps": "4",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Remo pesado",
+              "sets": 4,
+              "reps": "6-8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar técnico",
+              "sets": 6,
+              "reps": "3-4",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Towel hang",
+              "sets": 3,
+              "reps": "25s",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            },
+            {
+              "name": "Pull-ups 2:00 al 70%",
+              "sets": 2,
+              "reps": "MAX",
+              "rest_sec": 180,
+              "category": "test",
+              "notes": "2 rondas con descanso. Sin fallo.",
+              "is_station": true,
+              "station_sec": 120
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Sentadilla",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Walking lunges 30-40kg",
+              "sets": 4,
+              "reps": "30-40 pasos",
+              "rest_sec": 150,
+              "category": "pierna",
+              "notes": ""
+            },
+            {
+              "name": "PM rumano",
+              "sets": 4,
+              "reps": "8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Bulgarian",
+              "sets": 3,
+              "reps": "8/pierna",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Zona 2",
+              "sets": 1,
+              "reps": "25 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips estrictos",
+              "sets": 5,
+              "reps": "8",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Dips pausa",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Press militar",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Flexiones plio suaves",
+              "sets": 3,
+              "reps": "3",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": "Solo si hombro OK."
+            },
+            {
+              "name": "Tríceps + rotadores",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "Squat jumps",
+              "sets": 5,
+              "reps": "3",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "KB Squat & Pull (24-28kg)",
+              "sets": 5,
+              "reps": "8",
+              "rest_sec": 90,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Devil Press (2x10-12kg)",
+              "sets": 6,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "KB swings",
+              "sets": 5,
+              "reps": "12",
+              "rest_sec": 60,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Test KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": "Marca de referencia.",
+              "is_station": true,
+              "station_sec": 120
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Simulación parcial B (Lunges/TTB/Devil) — HERO Baseline Test 2",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "TEST Walking Lunges 50kg 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": "REGISTRA REPS. Rodilla toca suelo.",
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "TEST Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": "REGISTRA REPS VÁLIDAS.",
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "TEST Devil Press 2x15kg 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": "REGISTRA. Anota técnica y hombros.",
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "3": {
+      "block": "Bloque 1 — Base Gold técnica y estructural",
+      "week_label": "Semana 3 — Técnica + volumen estable",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Pull-ups pausa",
+              "sets": 4,
+              "reps": "4",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Remo pesado",
+              "sets": 4,
+              "reps": "6-8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 6,
+              "reps": "4-5",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Hollow hold",
+              "sets": 3,
+              "reps": "30s",
+              "rest_sec": 60,
+              "category": "core",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Sentadilla",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Walking lunges 40kg",
+              "sets": 4,
+              "reps": "40 pasos",
+              "rest_sec": 150,
+              "category": "pierna",
+              "notes": ""
+            },
+            {
+              "name": "PM rumano",
+              "sets": 4,
+              "reps": "8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Bulgarian",
+              "sets": 3,
+              "reps": "8/pierna",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Zona 2",
+              "sets": 1,
+              "reps": "25 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips estrictos",
+              "sets": 5,
+              "reps": "8",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Dips pausa",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Press militar",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Flexiones tempo",
+              "sets": 3,
+              "reps": "12",
+              "rest_sec": 90,
+              "category": "empuje",
+              "notes": ""
+            },
+            {
+              "name": "Tríceps",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "Box jumps",
+              "sets": 5,
+              "reps": "3",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "KB Squat & Pull (28kg)",
+              "sets": 5,
+              "reps": "8",
+              "rest_sec": 90,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Devil Press (2x12kg)",
+              "sets": 6,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "KB swings",
+              "sets": 5,
+              "reps": "12",
+              "rest_sec": 60,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Farmer carry",
+              "sets": 4,
+              "reps": "40m",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Simulación 3 estaciones (Pull/KB/Dips) 80%",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00 al 80%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "KB Squat & Pull 2:00 al 80%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00 al 80%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "4": {
+      "block": "Bloque 1 — Base Gold técnica y estructural",
+      "week_label": "Semana 4 — Consolidación técnica (Lunges/TTB/Devil) 80% + deload ligero",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Pull-ups pausa",
+              "sets": 4,
+              "reps": "5",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Remo",
+              "sets": 4,
+              "reps": "8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 8,
+              "reps": "4",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Hang",
+              "sets": 3,
+              "reps": "30s",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Sentadilla",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Lunges 50kg técnica",
+              "sets": 4,
+              "reps": "20 pasos",
+              "rest_sec": 150,
+              "category": "pierna",
+              "notes": ""
+            },
+            {
+              "name": "PM rumano",
+              "sets": 4,
+              "reps": "8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Bulgarian",
+              "sets": 3,
+              "reps": "8/pierna",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Zona 2",
+              "sets": 1,
+              "reps": "30 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips estrictos",
+              "sets": 5,
+              "reps": "8",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Dips pausa",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Press militar",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Flexiones plio",
+              "sets": 5,
+              "reps": "3",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "Rotadores",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "Box jumps",
+              "sets": 5,
+              "reps": "3",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "KB Squat & Pull 32kg",
+              "sets": 5,
+              "reps": "6",
+              "rest_sec": 90,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Devil Press 2x15kg",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "KB swings",
+              "sets": 5,
+              "reps": "12",
+              "rest_sec": 60,
+              "category": "metabólico",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Simulación 3 estaciones (Lunges/TTB/Devil) 80%",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Walking Lunges 50kg 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Devil Press 2x15kg 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "5": {
+      "block": "Bloque 2 — Fuerza específica Gold",
+      "week_label": "Semana 5 — Fuerza Pull (lastre) + circuito 4 estaciones",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups estrictos",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Dominada last (5-10kg)",
+              "sets": 5,
+              "reps": "3-5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Pull-ups sin lastre",
+              "sets": 3,
+              "reps": "MAX-2",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": "Deja 2 reps en reserva."
+            },
+            {
+              "name": "Remo pesado",
+              "sets": 4,
+              "reps": "6-8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 8,
+              "reps": "4-6",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Dead hang",
+              "sets": 4,
+              "reps": "30s",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Sentadilla",
+              "sets": 5,
+              "reps": "3-5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Walking lunges 50kg",
+              "sets": 5,
+              "reps": "30-45s/bloque",
+              "rest_sec": 150,
+              "category": "pierna",
+              "notes": ""
+            },
+            {
+              "name": "Trap bar/PM rumano",
+              "sets": 4,
+              "reps": "5-8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Step-ups pesados",
+              "sets": 3,
+              "reps": "8/pierna",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Zona 2",
+              "sets": 1,
+              "reps": "25-35 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips estrictos",
+              "sets": 4,
+              "reps": "10",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Fondos last (10kg)",
+              "sets": 5,
+              "reps": "3-5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Press militar",
+              "sets": 4,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Flexiones plio",
+              "sets": 5,
+              "reps": "3",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "Face pulls",
+              "sets": 4,
+              "reps": "20",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Rot externa",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 32kg",
+              "sets": 6,
+              "reps": "10-12",
+              "rest_sec": 90,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Devil Press 2x15kg",
+              "sets": 6,
+              "reps": "6-8",
+              "rest_sec": 120,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "KB swing",
+              "sets": 5,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Med ball slams",
+              "sets": 5,
+              "reps": "8",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "Farmer carry pesado",
+              "sets": 5,
+              "reps": "30m",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Circuito 4 estaciones 80-85%",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "6": {
+      "block": "Bloque 2 — Fuerza específica Gold",
+      "week_label": "Semana 6 — Fuerza Pull + circuito 4 (KB/Lunges/TTB/Devil)",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups estrictos",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Dominada last (5-10kg)",
+              "sets": 5,
+              "reps": "3-5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Pull-ups sin lastre",
+              "sets": 3,
+              "reps": "MAX-2",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": "Deja 2 reps en reserva."
+            },
+            {
+              "name": "Remo pesado",
+              "sets": 4,
+              "reps": "6-8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 8,
+              "reps": "4-6",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Dead hang",
+              "sets": 4,
+              "reps": "30s",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Sentadilla",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Walking lunges 50kg",
+              "sets": 5,
+              "reps": "30-45s/bloque",
+              "rest_sec": 150,
+              "category": "pierna",
+              "notes": ""
+            },
+            {
+              "name": "Trap bar/PM",
+              "sets": 4,
+              "reps": "5-8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Bulgarian",
+              "sets": 3,
+              "reps": "8/pierna",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Zona 2",
+              "sets": 1,
+              "reps": "30 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips estrictos",
+              "sets": 4,
+              "reps": "10",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Fondos last",
+              "sets": 5,
+              "reps": "3-5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Press militar",
+              "sets": 4,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Flexiones plio",
+              "sets": 5,
+              "reps": "3",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "Face pulls",
+              "sets": 4,
+              "reps": "20",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Rot externa",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 32kg",
+              "sets": 6,
+              "reps": "10-12",
+              "rest_sec": 90,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Devil Press 2x15kg",
+              "sets": 6,
+              "reps": "6-8",
+              "rest_sec": 120,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "KB swing",
+              "sets": 5,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Med ball slams",
+              "sets": 5,
+              "reps": "8",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "Farmer carry",
+              "sets": 5,
+              "reps": "30m",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Circuito 4 estaciones (KB/Lunges/TTB/Devil) 80-85%",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Walking Lunges 50kg 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "7": {
+      "block": "Bloque 2 — Fuerza específica Gold",
+      "week_label": "Semana 7 — Fuerza Pull + circuito 4 (Pull/Dips/Lunges/Devil) 85%",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups estrictos",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Dominada last (5-10kg)",
+              "sets": 5,
+              "reps": "3-5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Pull-ups sin lastre",
+              "sets": 3,
+              "reps": "MAX-2",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": "Deja 2 reps en reserva."
+            },
+            {
+              "name": "Remo pesado",
+              "sets": 4,
+              "reps": "6-8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 8,
+              "reps": "4-6",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Dead hang",
+              "sets": 4,
+              "reps": "30s",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Sentadilla",
+              "sets": 5,
+              "reps": "3-5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Walking lunges 50kg",
+              "sets": 5,
+              "reps": "30-45s/bloque",
+              "rest_sec": 150,
+              "category": "pierna",
+              "notes": ""
+            },
+            {
+              "name": "Trap bar",
+              "sets": 4,
+              "reps": "5-8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Step-ups pesados",
+              "sets": 3,
+              "reps": "8/pierna",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Zona 2",
+              "sets": 1,
+              "reps": "30 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips estrictos",
+              "sets": 4,
+              "reps": "10",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Fondos last",
+              "sets": 5,
+              "reps": "3-5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Press militar",
+              "sets": 4,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Flexiones plio",
+              "sets": 5,
+              "reps": "3",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "Face pulls",
+              "sets": 4,
+              "reps": "20",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 32kg",
+              "sets": 6,
+              "reps": "10-12",
+              "rest_sec": 90,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Devil Press 2x15kg",
+              "sets": 6,
+              "reps": "6-8",
+              "rest_sec": 120,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "KB swing",
+              "sets": 5,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Med ball slams",
+              "sets": 5,
+              "reps": "8",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "Farmer carry",
+              "sets": 5,
+              "reps": "30m",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Circuito 4 estaciones (Pull/Dips/Lunges/Devil) 85%",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Walking Lunges 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "8": {
+      "block": "Bloque 2 — Fuerza específica Gold",
+      "week_label": "Semana 8 — Deload relativo (3 estaciones 70%)",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Remo",
+              "sets": 3,
+              "reps": "8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 5,
+              "reps": "4",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Prehab hombro",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "recuperación",
+              "notes": "Face pulls + rotación externa"
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Sentadilla",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Lunges 40kg",
+              "sets": 3,
+              "reps": "20 pasos",
+              "rest_sec": 150,
+              "category": "pierna",
+              "notes": ""
+            },
+            {
+              "name": "PM rumano",
+              "sets": 3,
+              "reps": "8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Zona 2",
+              "sets": 1,
+              "reps": "25 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips",
+              "sets": 3,
+              "reps": "8",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Press militar ligero",
+              "sets": 3,
+              "reps": "6",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Rotadores",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 24kg",
+              "sets": 3,
+              "reps": "8",
+              "rest_sec": 90,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Devil Press 2x12kg",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "KB swing",
+              "sets": 3,
+              "reps": "12",
+              "rest_sec": 60,
+              "category": "metabólico",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Deload: 3 estaciones 70%, técnica pura",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00 al 70%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00 al 70%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00 al 70%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "9": {
+      "block": "Bloque 3 — Conversión a resistencia competitiva",
+      "week_label": "Semana 9 — Conversión: EMOM + circuito 5 estaciones 85%",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups EMOM 10min",
+              "sets": 1,
+              "reps": "4-6/min",
+              "rest_sec": 600,
+              "category": "test",
+              "notes": "10 min. 4-6 reps perfectas por minuto."
+            },
+            {
+              "name": "Pull-ups 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": "Marca válida.",
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Toes-to-Bar EMOM 10min",
+              "sets": 1,
+              "reps": "4-6/min",
+              "rest_sec": 600,
+              "category": "test",
+              "notes": null
+            },
+            {
+              "name": "Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": "Mini-series.",
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Remo ligero",
+              "sets": 3,
+              "reps": "12",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Prehab hombro",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Walking lunges 50kg",
+              "sets": 3,
+              "reps": "2:00 bloques",
+              "rest_sec": 300,
+              "category": "test",
+              "notes": "Descanso 4-5 min entre bloques.",
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Sentadilla ligera",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "pierna",
+              "notes": ""
+            },
+            {
+              "name": "Bike intervals",
+              "sets": 8,
+              "reps": "30s on/90s off",
+              "rest_sec": 120,
+              "category": "cardio",
+              "notes": "8 x 30s fuerte."
+            },
+            {
+              "name": "Core anti-rotación",
+              "sets": 3,
+              "reps": "12",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips EMOM 10min",
+              "sets": 1,
+              "reps": "6-10/min",
+              "rest_sec": 600,
+              "category": "test",
+              "notes": null
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": "Marca válida.",
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Press militar ligero",
+              "sets": 3,
+              "reps": "8",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Flexiones plio",
+              "sets": 5,
+              "reps": "3",
+              "rest_sec": 60,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "Rot externa + serrato",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 240,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 240,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "KB Squat & Pull 2:00 (ronda 2)",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": "Solo si técnica limpia.",
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Farmer carry",
+              "sets": 3,
+              "reps": "40m",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Circuito 5 estaciones 85%",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "10": {
+      "block": "Bloque 3 — Conversión a resistencia competitiva",
+      "week_label": "Semana 10 — Conversión: circuito 6 estaciones 85%",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups estrictos",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Dominada last (5-10kg)",
+              "sets": 5,
+              "reps": "3-5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Pull-ups sin lastre",
+              "sets": 3,
+              "reps": "MAX-2",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": "Deja 2 reps en reserva."
+            },
+            {
+              "name": "Remo pesado",
+              "sets": 4,
+              "reps": "6-8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 8,
+              "reps": "4-6",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Dead hang",
+              "sets": 4,
+              "reps": "30s",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Walking lunges 50kg",
+              "sets": 4,
+              "reps": "2:00",
+              "rest_sec": 240,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Sentadilla",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Bike",
+              "sets": 1,
+              "reps": "20 min zone2",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips EMOM 10min",
+              "sets": 1,
+              "reps": "6-10/min",
+              "rest_sec": 600,
+              "category": "test",
+              "notes": null
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": null,
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Press militar",
+              "sets": 3,
+              "reps": "8",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Rotadores",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 240,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 240,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "KB swing",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "metabólico",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Circuito 6 estaciones 85% — formato completo",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Walking Lunges 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "11": {
+      "block": "Bloque 3 — Conversión a resistencia competitiva",
+      "week_label": "Semana 11 — Circuito 6 estaciones 90%",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups EMOM 10min",
+              "sets": 1,
+              "reps": "4-6/min",
+              "rest_sec": 600,
+              "category": "test",
+              "notes": null
+            },
+            {
+              "name": "Toes-to-Bar EMOM 10min",
+              "sets": 1,
+              "reps": "4-6/min",
+              "rest_sec": 600,
+              "category": "test",
+              "notes": null
+            },
+            {
+              "name": "Remo",
+              "sets": 3,
+              "reps": "10",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Prehab",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Walking lunges 50kg",
+              "sets": 4,
+              "reps": "2:00",
+              "rest_sec": 240,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Sentadilla",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Bike",
+              "sets": 1,
+              "reps": "20 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips EMOM 10min",
+              "sets": 1,
+              "reps": "6-10/min",
+              "rest_sec": 600,
+              "category": "test",
+              "notes": null
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": null,
+              "is_station": true,
+              "station_sec": 120
+            },
+            {
+              "name": "Press militar",
+              "sets": 3,
+              "reps": "8",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Rotadores",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 240,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 240,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "KB swing",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "metabólico",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Circuito 6 estaciones 90%",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Walking Lunges 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "12": {
+      "block": "Bloque 3 — Conversión a resistencia competitiva",
+      "week_label": "Semana 12 — Deload (4 estaciones 70%)",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Prehab",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Lunges 40kg",
+              "sets": 3,
+              "reps": "1:30",
+              "rest_sec": 180,
+              "category": "test",
+              "notes": 90
+            },
+            {
+              "name": "Sentadilla",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Zona 2",
+              "sets": 1,
+              "reps": "20 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips",
+              "sets": 3,
+              "reps": "8",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Press militar ligero",
+              "sets": 3,
+              "reps": "6",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Rotadores",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "traccion",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 24kg",
+              "sets": 3,
+              "reps": "8",
+              "rest_sec": 90,
+              "category": "metabólico",
+              "notes": ""
+            },
+            {
+              "name": "Devil Press 2x12kg",
+              "sets": 3,
+              "reps": "8",
+              "rest_sec": 120,
+              "category": "metabólico",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Deload: 4 estaciones 70%",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00 70%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00 70%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00 70%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Devil Press 2:00 70%",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "13": {
+      "block": "Bloque 4 — Precompetencia Gold",
+      "week_label": "Semana 13 — Técnica + circuito completo",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups explosivos estrictos",
+              "sets": 5,
+              "reps": "4",
+              "rest_sec": 120,
+              "category": "potencia",
+              "notes": ""
+            },
+            {
+              "name": "Dominada last ligera",
+              "sets": 3,
+              "reps": "3",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 6,
+              "reps": "5",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Agarre corto",
+              "sets": 3,
+              "reps": "20s",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            },
+            {
+              "name": "Prehab",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Sentadilla",
+              "sets": 3,
+              "reps": "3",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Walking lunges 50kg",
+              "sets": 2,
+              "reps": "2:00",
+              "rest_sec": 300,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Zona 2",
+              "sets": 1,
+              "reps": "20 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            },
+            {
+              "name": "Movilidad",
+              "sets": 1,
+              "reps": "10 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips",
+              "sets": 5,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Fondos last ligero",
+              "sets": 3,
+              "reps": "3",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Press militar ligero",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Hombro saludable",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 240,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Simulación Gold completa 90%",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Walking Lunges 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "14": {
+      "block": "Bloque 4 — Precompetencia Gold",
+      "week_label": "Semana 14 — Simulación Gold completa 90%",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups estrictos",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Dominada last (5-10kg)",
+              "sets": 5,
+              "reps": "3-5",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Pull-ups sin lastre",
+              "sets": 3,
+              "reps": "MAX-2",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": "Deja 2 reps en reserva."
+            },
+            {
+              "name": "Remo pesado",
+              "sets": 4,
+              "reps": "6-8",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 8,
+              "reps": "4-6",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Dead hang",
+              "sets": 4,
+              "reps": "30s",
+              "rest_sec": 60,
+              "category": "agarre",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Sentadilla",
+              "sets": 3,
+              "reps": "3",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Lunges 50kg",
+              "sets": 2,
+              "reps": "2:00",
+              "rest_sec": 300,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Zona 2",
+              "sets": 1,
+              "reps": "20 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips",
+              "sets": 5,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Fondos last ligero",
+              "sets": 3,
+              "reps": "3",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Press militar",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Hombro",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 240,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Simulación Gold completa 90%",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Walking Lunges 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "15": {
+      "block": "Bloque 4 — Precompetencia Gold",
+      "week_label": "Semana 15 — Simulación Gold completa 95%",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups técnica",
+              "sets": 4,
+              "reps": "4",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 5,
+              "reps": "5",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Prehab",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Sentadilla",
+              "sets": 3,
+              "reps": "3",
+              "rest_sec": 180,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Lunges 50kg",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 180,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Zona 2",
+              "sets": 1,
+              "reps": "15 min",
+              "rest_sec": 0,
+              "category": "cardio",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Dips",
+              "sets": 4,
+              "reps": "6",
+              "rest_sec": 150,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Press militar ligero",
+              "sets": 3,
+              "reps": "5",
+              "rest_sec": 90,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Hombro",
+              "sets": 3,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "KB Squat & Pull 2:00 técnica",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 180,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Devil Press 2:00 técnica",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "Simulación Gold completa 95%",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Walking Lunges 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    },
+    "16": {
+      "block": "Bloque 4 — Precompetencia Gold",
+      "week_label": "Semana 16 — Puesta a punto y test final / competencia",
+      "days": [
+        {
+          "day": "Lunes",
+          "focus": "Pull + Toes-to-Bar",
+          "warmup": [
+            "Movilidad torácica + Band pull-aparts 2x20",
+            "Face pulls 2x20",
+            "Rotación externa 2x15/lado",
+            "Scapular pull-ups 2x8",
+            "Dead hang 2x20s"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups técnica ligera",
+              "sets": 3,
+              "reps": "4",
+              "rest_sec": 120,
+              "category": "traccion",
+              "notes": ""
+            },
+            {
+              "name": "Toes-to-bar",
+              "sets": 3,
+              "reps": "4",
+              "rest_sec": 90,
+              "category": "core",
+              "notes": ""
+            },
+            {
+              "name": "Prehab",
+              "sets": 2,
+              "reps": "15",
+              "rest_sec": 60,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Martes",
+          "focus": "Piernas + Lunges",
+          "warmup": [
+            "Movilidad tobillo/cadera",
+            "Sentadilla libre",
+            "Goblet squat 2x10 ligero"
+          ],
+          "exercises": [
+            {
+              "name": "Mobes + activación",
+              "sets": 1,
+              "reps": "10 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": ""
+            }
+          ]
+        },
+        {
+          "day": "Jueves",
+          "focus": "Push + Dips",
+          "warmup": [
+            "Rotación externa banda 3x15",
+            "Scapular push-ups 3x12",
+            "Wall slides 3x10",
+            "Face pulls 3x15"
+          ],
+          "exercises": [
+            {
+              "name": "Mini circuito 60%",
+              "sets": 1,
+              "reps": "3 estaciones x 1:00",
+              "rest_sec": 60,
+              "category": "test",
+              "notes": "Pull-ups + Dips + KB corto.",
+              "is_station": true,
+              "station_sec": 60
+            }
+          ]
+        },
+        {
+          "day": "Viernes",
+          "focus": "KB + Devil Press + potencia",
+          "warmup": [
+            "Bisagra cadera",
+            "Movilidad hombro",
+            "Burpee sin carga 5 reps",
+            "Clean ligero 2x5"
+          ],
+          "exercises": [
+            {
+              "name": "Descanso activo",
+              "sets": 1,
+              "reps": "15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Movilidad suave."
+            }
+          ]
+        },
+        {
+          "day": "Sábado",
+          "focus": "TEST FINAL / COMPETENCIA GOLD",
+          "warmup": [
+            "10 min movilidad general",
+            "3 rounds: 10 squats + 5 push-ups + 5 pull-ups + 30s plank"
+          ],
+          "exercises": [
+            {
+              "name": "Pull-ups 2:00 COMPETENCIA",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "KB Squat & Pull 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Dips 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Walking Lunges 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Toes-to-Bar 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 120,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Descanso/transición",
+              "sets": 1,
+              "reps": "2:00",
+              "rest_sec": 0,
+              "category": "descanso",
+              "is_rest": true,
+              "notes": "Respira, hidrátate."
+            },
+            {
+              "name": "Devil Press 2:00",
+              "sets": 1,
+              "reps": "MAX",
+              "rest_sec": 0,
+              "category": "test",
+              "notes": 120
+            },
+            {
+              "name": "Movilidad + videoanálisis",
+              "sets": 1,
+              "reps": "10-15 min",
+              "rest_sec": 0,
+              "category": "recuperación",
+              "notes": "Revisa video. Anota molestias."
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "blocks": {
+    "1": {
+      "name": "Bloque 1 — Base Gold técnica y estructural",
+      "weeks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "goal": "Medir marcas reales en 2 min. Limpiar técnica. Preparar hombros. Mejorar toes-to-bar."
+    },
+    "2": {
+      "name": "Bloque 2 — Fuerza específica Gold",
+      "weeks": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "goal": "Subir fuerza en dominadas y fondos. Mejorar lunges con 50kg. Reforzar cadera, core y agarre."
+    },
+    "3": {
+      "name": "Bloque 3 — Conversión a resistencia competitiva",
+      "weeks": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "goal": "Convertir fuerza en repeticiones de 2 minutos. Trabajr pacing. Reducir reps nulas."
+    },
+    "4": {
+      "name": "Bloque 4 — Precompetencia Gold",
+      "weeks": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "goal": "Simular circuito completo. Definir estrategia. Llegar fuerte, rápido y sin dolor."
+    }
+  },
+  "stations": {
+    "pull_ups": "Pull-ups estrictos",
+    "kb_squat_pull": "KB Squat & Pull 32kg",
+    "dips": "Dips",
+    "walking_lunges": "Walking Lunges 50kg",
+    "toes_to_bar": "Toes-to-Bar",
+    "devil_press": "Devil Press 2x15kg"
+  },
+  "goals": {
+    "pull_ups": {
+      "baseline": "12-15 en frío",
+      "target": "22-30 válidas en 2:00",
+      "competitive": "30+"
+    },
+    "kb_squat_pull": {
+      "baseline": "Medir",
+      "target": "35-50 válidas en 2:00",
+      "competitive": "50+"
+    },
+    "dips": {
+      "baseline": "30 en frío",
+      "target": "35-45 válidas en 2:00",
+      "competitive": "45+"
+    },
+    "walking_lunges": {
+      "baseline": "Completar 2:00 sin soltar",
+      "target": "Ritmo estable",
+      "competitive": "Ritmo alto"
+    },
+    "toes_to_bar": {
+      "baseline": "15 reps",
+      "target": "25-35 válidas en 2:00",
+      "competitive": "35+"
+    },
+    "devil_press": {
+      "baseline": "Técnica",
+      "target": "Ritmo constante",
+      "competitive": "Cierre fuerte en últimos 30s"
+    }
+  }
+}
