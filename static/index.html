@@ -678,12 +678,27 @@ async function toggleExercise(week, day, idx, checked) {
   const saved = r.saved || {};
   const completed = saved.completed || {};
   completed[String(idx)] = checked;
-  await postJSON(API.save, {week, day, completed, reps_log: saved.reps_log || {}});
+  // Asegurar que el save se complete antes de re-renderizar
+  const saveResult = await postJSON(API.save, {week, day, completed, reps_log: saved.reps_log || {}});
+  // Actualizar el DOM localmente sin re-fetch para confirmación visual inmediata
+  const cb = document.querySelector(`#ex-${idx} input[type=checkbox]`);
+  if (cb) cb.checked = checked;
+  const item = document.querySelector(`#ex-${idx}`);
+  if (item) {
+    if (checked) item.classList.add('done');
+    else item.classList.remove('done');
+  }
+  // Actualizar texto del botón Completar si existe
+  const markBtn = document.querySelector(`#ex-${idx} .mark-btn`);
+  if (markBtn) {
+    markBtn.textContent = checked ? 'Desmarcar' : 'Completar';
+    markBtn.dataset.checked = String(!checked);
+  }
+  return saveResult;
 }
 
 async function markExerciseExplicit(week, day, idx, checked) {
   await toggleExercise(week, day, idx, checked);
-  await renderSession(week, day);
 }
 async function saveReps(week, day, idx, value, field) {
   const r = await fetchJSON(API.session(week, day));
@@ -804,7 +819,7 @@ document.getElementById('test-form').onsubmit = async (e) => {
 document.addEventListener('click', async (e) => {
   const btn = e.target.closest('.mark-btn');
   if (!btn) return;
-  e.preventDefault();
+  btn.disabled = true;
   await markExerciseExplicit(
     parseInt(btn.dataset.week, 10),
     parseInt(btn.dataset.day, 10),
